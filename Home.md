@@ -6,12 +6,12 @@ Welcome to the Image-Preview-for-Links wiki!
 
   `<link href="https://rawgit.com/shaneapen/Image-Preview-for-Links/master/image_preview_for_links.css" rel="stylesheet">     `
 
-  `<script type="text/javascript">`
-    `$(function() {`
-                `$('#p1 a').miniPreview({ prefetch: 'pageload' });`
-                `$('#p2 a').miniPreview({ prefetch: 'parenthover' });`
-                `$('#p3 a').miniPreview({ prefetch: 'none' });`
-            `});`
-  `</script> 
+`<script type="text/javascript">``
+    ``$(function() {``
+                ``$('#p1 a').miniPreview({ prefetch: 'pageload' });``
+                ``$('#p2 a').miniPreview({ prefetch: 'parenthover' });``
+                ``$('#p3 a').miniPreview({ prefetch: 'none' });``
+            ``});``
+  ``</script> `
 
-<script src="https://rawgit.com/shaneapen/Image-Preview-for-Links/master/image_preview_for_links.js"></script>`
+`<script src="https://rawgit.com/shaneapen/Image-Preview-for-Links/master/image_preview_for_links.js"></script>`
